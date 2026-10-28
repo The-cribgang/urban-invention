@@ -1,0 +1,8 @@
+[1mCancel 3 Runs in octo/hello[m
+
+  octo/hello              3
+
+[1m  Cancel these Runs? [y/N][m
+[38;2;158;158;158m  A Run that is not cancelable needs force-cancel: press C to escalate.[m
+
+[38;2;158;158;158m  Press v to inspect the frozen set.  n/esc to cancel.[m

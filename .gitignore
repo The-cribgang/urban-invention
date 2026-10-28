@@ -1,0 +1,14 @@
+# Compiled binary — gh extension and standalone builds share the name
+/gh-runs
+/gh-runs.exe
+
+# Release artifacts
+/dist/
+
+# Go test output
+*.test
+coverage.out
+
+node_modules/
+
+.DS_Store
